@@ -1,7 +1,6 @@
 **Project Management**
 - [Roadmap](https://github.com/Ascend-Huawei/HiFly_Drone/wiki/Roadmap)
 
-
 **Contributing**
 - [How to Contribute](https://github.com/Ascend-Huawei/HiFly_Drone/wiki/How-to-Contribute)
 - [Contributor License Agreement](https://github.com/Ascend-Huawei/HiFly_Drone/wiki/Contributor-License-Agreement)
@@ -10,3 +9,4 @@
 
 **Documentations**
 - [Document Repository]()
+- [TP Link Wireless Router Setup](https://github.com/Ascend-Huawei/HiFly_Drone/wiki/TP-Link-Wireless-Router-Setup)
