@@ -1,6 +1,6 @@
-### A quick setup guide to establish wireless connection between Atlas 200 DK and DJI Tello Ryze using TP Link (TL-WR902AC)
+## Wireless Router setup guide for Atlas 200 DK and DJI Tello Ryze with TP Link (TL-WR902AC)
 
-## Table of Content
+### Table of Content
 [Configure and connect Wireless Router](#configuration-and-connection)<br>
 [Troubleshoot connection issues](#common-connection-issues)<br>
 [USB internet connection](#200-dk-usb-internet-connection)<br>
