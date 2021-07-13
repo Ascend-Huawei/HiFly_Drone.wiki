@@ -5,7 +5,7 @@
 - [How to Contribute](https://github.com/Ascend-Huawei/HiFly_Drone/wiki/How-to-Contribute)
 - [Contributor License Agreement](https://github.com/Ascend-Huawei/HiFly_Drone/wiki/Contributor-License-Agreement)
 - [Programming Specifications]()
-- [Requested Extensions]()
+- [Requested Extensions](https://github.com/Ascend-Huawei/HiFly_Drone/wiki/Requested-Extensions)
 
 **Documentations**
 - [Document Repository]()
