@@ -16,8 +16,6 @@ PID Tracker: A drone that can operate on imperfect visual data stream. A closed-
 
 Electronic devices that automatically regulates a **process variable (system parameter that needs to be controlled)** to a **set point** (desire state & value for process variable) without human intervention. A sensor is used to regulate process variable to provide feedback to control system. Read more on Control Theory. 
 
-![Smart%20Demo%20Closed-loop%20Control%200bc8a785bd254651bc699c97cf590518/Capture.png](Smart%20Demo%20Closed-loop%20Control%200bc8a785bd254651bc699c97cf590518/Capture.png)
-
 1. Measure process variable with sensor and provide feedback to control system
 2. Difference b/w process variable and set point is used by control system (compensator) to determine the desired actuator output to drive the system
 3. Calculate Steady State Error - final difference between process variable and set point
@@ -29,8 +27,7 @@ In short:
 
 - PID is a simple control mechanism widely used in the industry due to their robust performance on a wide range of operation.
 - Consists of three basic coefficients: proportional, integral and derivative varied to obtain optimal response
-
-![Smart%20Demo%20Closed-loop%20Control%200bc8a785bd254651bc699c97cf590518/Untitled.png](Smart%20Demo%20Closed-loop%20Control%200bc8a785bd254651bc699c97cf590518/Untitled.png)
+![PID Flow Diagram](https://github.com/Ascend-Huawei/HiFly_Drone/blob/main/.github/images/pid_flow_diagram.png)
 
 Output signal depends only on the error term (difference between set-point and process variable)
 
@@ -60,7 +57,7 @@ GitHub Branch: [poc/closed_loop_demo](https://github.com/Ascend-Huawei/HiFly_Dro
 
 ### System Flow Diagram
 
-![Smart%20Demo%20Closed-loop%20Control%200bc8a785bd254651bc699c97cf590518/closed_loop_flow_(1).png](Smart%20Demo%20Closed-loop%20Control%200bc8a785bd254651bc699c97cf590518/closed_loop_flow_(1).png)
+![PID Tracker System Diagram](https://github.com/Ascend-Huawei/HiFly_Drone/blob/main/.github/images/pid_tracker_flow_diagram.png)
 
 ### Experimental Results
 
