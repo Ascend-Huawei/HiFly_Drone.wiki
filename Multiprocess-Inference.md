@@ -26,7 +26,7 @@ This approach spawns a ModelProcessor object in each AI Processors and persists 
 This approach uses a MultiProcessManager to manager storing and getting frames with Queue. Incoming frames are first put into queue and sent to ModelProcessors for inference. Frame is then dequeued once models from different processors have completed inference. Under this implementation, we were **able to increase the FPS for some models by utilizing AI Processor resources more intelligently** (inference only when you need to).
 
 ### AsyncInference System
-![Asynchronous Inference System Diagram](https://github.com/Ascend-Huawei/HiFly_Drone/blob/main/.github/images/mpsampling.png)<br>
+![Asynchronous Inference System Diagram](https://github.com/Ascend-Huawei/HiFly_Drone/blob/main/.github/images/mpsystem.png)<br>
 The Input Feeder has three methods of operation (Greedy, Conditional, and Auto/Manual Adjust). Frames are passed into Input Queue based on the type of operation and get sent to different Inference Processes thereafter. Inference results from the processors are then forwarded and aggregated in the Output Pool awaiting to be displayed by Output Displayer. 
 
 
