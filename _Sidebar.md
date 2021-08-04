@@ -7,7 +7,8 @@
 - [Programming Specifications](https://github.com/Ascend-Huawei/HiFly_Drone/wiki/Programming-Specification)
 - [Requested Extensions](https://github.com/Ascend-Huawei/HiFly_Drone/wiki/Requested-Extensions)
 
-**Documentations**
+**Setup and Experimental Documentations**
 - [Document Repository]()
 - [TP Link Wireless Router Setup](https://github.com/Ascend-Huawei/HiFly_Drone/wiki/TP-Link-Wireless-Router-Setup)
+- [Asynchronous and Parallel Inference]()
 - [PID Tracker](https://github.com/Ascend-Huawei/HiFly_Drone/wiki/Closed-Loop-PID-Tracker)
