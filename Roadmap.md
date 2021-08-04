@@ -10,9 +10,15 @@ We usually begin to work on a topic with an "exploration" phase to understand th
 
 ## Goals
 List of goals to accomplish in 2021
+- ✔️ Drone control on Edge
+- ✔️ Edge inference on video relay from Drone
+- ✔️ Intelligent systems for drone
+- More sophisticated deep learning models: depth-estimation, obstacle avoidance, 3D reconstruction, feature mapping
+- Integration of more suitable deep-learning models for edge devices
+- Autonomous Flight
 
-## Theme for HiFly 2021
-What we learn and should focus on this year
 
 ## Contributions to HiFly 
-A list of contributions made in 2021 to HiFly
+- July 2021: First intelligent drone applications based on inference results from edge device
+- June 2021: Drone control integrate on the Atlas 200 DK + running offline models
+
