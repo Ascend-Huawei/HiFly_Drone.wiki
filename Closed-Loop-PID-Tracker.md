@@ -4,7 +4,7 @@ PID Tracker: A drone that can operate on imperfect visual data stream. A closed-
 
 ---
 **[What is Closed-Loop Control](#what-is-closed-loop-control)**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**[What is Closed-Loop Control](#what-is-closed-loop-control)**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**[What is a PID Controller](#what-is-a-pid-controller)**<br>
 **[PID Tracker: Search and Track](#pid-tracker-search-and-track)**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**[Systemic Overview](#systemic-overview)**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**[System Flow Diagram](#system-flow-diagram)**<br>
@@ -20,9 +20,9 @@ Electronic devices that automatically regulates a **process variable (system par
 2. Difference b/w process variable and set point is used by control system (compensator) to determine the desired actuator output to drive the system
 3. Calculate Steady State Error - final difference between process variable and set point
 
-### **What is PID (Proportional-Integral-Derivative)**
+### **What is a PID Controller**
 
-A proportional–integral–derivative controller (PID controller or three-term controller) is a control loop mechanism employing feedback that is widely used in industrial control systems and a variety of other applications requiring continuously modulated control.
+A PID (Proportional–Integral–Derivative) controller is a control loop mechanism employing feedback that is widely used in industrial control systems and a variety of other applications requiring continuously modulated control.
 In short:
 
 - PID is a simple control mechanism widely used in the industry due to their robust performance on a wide range of operation.
