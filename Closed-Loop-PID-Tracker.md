@@ -31,10 +31,9 @@ In short:
 
 Output signal depends only on the error term (difference between set-point and process variable)
 
-1. **Proportional gain $K_p$** - determines the ratio of output response to the error signal. (I.e.: If error=10, a proportional gain of 5 implies $K_p=50$); Increasing $K_p$ implies increasing speed of control system response, but large value of $K_p$ might lead to oscillation and unstable system. 
-2. **Integral Response $K_i$** - sums the error term over time, such that a momentary small error term will increase integral response over time. Used to drive the steady state error (final difference b/w process variable and set point) down to 0 ideally.  
-3. **Derivative Response $K_d$** - causes the output to decrease if the process variable is increasing rapidly. Proportional to the rate of change of process variable. 
-Determines how sensitivity the control system is to changes in the error term, thus increase speed of system response. Most practical control systems use small derivative time due to this variable being sensitive to noise in process variable signal. So a large derivative response in a noisy setting will lead to an unstable system.
+1. **Proportional gain <img src="https://render.githubusercontent.com/render/math?math=K_p">** - determines the ratio of output response to the error signal. (I.e.: If error=10, a proportional gain of 5 implies <img src="https://render.githubusercontent.com/render/math?math=K_p=50">) Increasing this value implies increasing speed of control system response, but a large value might lead to oscillation and unstable system. 
+2. **Integral Response <img src="https://render.githubusercontent.com/render/math?math=K_i">** - sums the error term over time, such that a momentary small error term will increase integral response over time. Used to drive the steady state error (final difference b/w process variable and set point) down to 0 ideally.  
+3. **Derivative Response <img src="https://render.githubusercontent.com/render/math?math=K_d">** - causes the output to decrease if the process variable is increasing rapidly. Proportional to the rate of change of process variable. Determines how sensitivity the control system is to changes in the error term, thus increase speed of system response. Most practical control systems use small derivative time due to this variable being sensitive to noise in process variable signal. So a large derivative response in a noisy setting will lead to an unstable system.
 
 >**Require Tuning of PID variables to obtain the optimal gains for P, I, and D to get an ideal response. This is one research area - to develop better tuning methods to improve transient performance of a system**
 
@@ -42,8 +41,6 @@ Determines how sensitivity the control system is to changes in the error term, t
 
 ## PID Tracker Search and Track
 Closed-loop control system with PID and object detection in trivial environment for person tracking and face tracking
-
-GitHub Branch: [poc/closed_loop_demo](https://github.com/Ascend-Huawei/HiFly_Drone/blob/poc/closed_loop_demo/src/closed_loop/run.py)
 
 ### Systemic Overview
 
