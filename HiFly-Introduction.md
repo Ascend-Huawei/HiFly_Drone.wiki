@@ -10,7 +10,7 @@ Among robotics, unmanned aerial vehicles (UAV), or mini flying robots, have been
 ## Powered by Huawei Ascend
  [Huawei Ascend](https://www.hiascend.com/) is a unified platform for AI, offering modern AI solutions to tackle challenges in various industries. As shown in the figure below, it covers the entire industry chain, including the Ascend series of processors, [Atlas series of hardware](https://www.hiascend.com/en/hardware/product), [Compute Architecture for Neural Networks (CANN)](https://e.huawei.com/en/products/cloud-computing-dc/atlas/cann), AI computing framework, application and development tool chain, administration and maintenance tools, industry applications and services. 
 
- ![Ascend Ecosystem](AscendStack.PNG)
+ ![Ascend Ecosystem](https://github.com/Ascend-Huawei/HiFly_Drone/blob/main/.github/images/AscendStack.PNG)
 
 ### Ascend Edge-Enabled Drone Application
 
@@ -25,7 +25,7 @@ Among robotics, unmanned aerial vehicles (UAV), or mini flying robots, have been
  HiFly is still a new platform and there is much work to be done, we are continuously expanding the platform with new ideas. With HiFly, we make it simple to interact with a drone and utilize its capabilities. We look forward to seeing how the community will utilize and advance this platform. 
 
 
- ![Iterative Development with HiFly](hilv_HiFly_system.png)
+ ![Iterative Development with HiFly](https://github.com/Ascend-Huawei/HiFly_Drone/blob/main/.github/images/hilv_HiFly_system.png)
  
 
 ### Modular Deep-Learning
