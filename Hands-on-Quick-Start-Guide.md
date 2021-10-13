@@ -13,10 +13,10 @@ This section highlights in point form the steps to manually control the drone us
 Explanation: The manual control function is located in `src/uav_utils.py`. It is invoked by the `LiveRunner` class in `RunLive.py` to give the user the option to manually control the drone. We spawn a `LiveRunner` instance to handle video stream, camera capture, acl inference when calling the `main.py` to run live experiments.
 
 ### Sandbox environment
-You can use the following script at the top level directory to explore HiFly in a sandbox environment
+You can save the following script at the top level project directory to explore HiFly in a sandbox environment.
 
 ```
-"""HiFly Sandbox Env
+"""HiFly Sandbox Script
 src/
     lib/                - Ascend Atlas library for ACL. Contains higher level wrapper for faster ACL execution (i.e. acl_resource.py) 
                         and modules for DVPP and camera/video input
