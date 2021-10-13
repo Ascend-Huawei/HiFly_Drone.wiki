@@ -12,5 +12,38 @@ This section highlights in point form the steps to manually control the drone us
 
 Explanation: The manual control function is located in `src/uav_utils.py`. It is invoked by the `LiveRunner` class in `RunLive.py` to give the user the option to manually control the drone. We spawn a `LiveRunner` instance to handle video stream, camera capture, acl inference when calling the `main.py` to run live experiments.
 
+### Sandbox environment
+You can use the following script at the top level directory to explore HiFly in a sandbox environment
+
+```
+"""HiFly Sandbox Env
+src/
+    lib/                - Ascend Atlas library for ACL. Contains higher level wrapper for faster ACL execution (i.e. acl_resource.py) 
+                        and modules for DVPP and camera/video input
+    parallel/           - Multiprocessing ACL inference project utilizing other onboard resource to speed up inference time
+
+    pid_controllers/    - Closed-loop drone visual servoing based on object detection  
+    model_processors/   - Model object wrapper for inference
+    utils/              - Menu function (ModuleSelector), Live drone demo (RunLive), platform config (params.py) and other utility functions
+    inference_filters/  - swappable result filters for sequantial predictions
+"""
+import sys
+sys.path.append("../src/")
+
+from djitellopy import Tello
+from utils.uav_utils import connect_uav, manual_control 
+from utils.params import params
+from utils.tools import load_model_processor
+
+tello = connect_uav()
+
+## To engage flight manually uncomment the line below
+# manual_control(uav)
+
+## Using ACL to load a model processor by passing in a model name
+# model_processor_obj_detection = load_model_processor("face_detection")
+
+```
+
 
  
