@@ -13,4 +13,4 @@
 - [TP Link Wireless Router Setup](https://github.com/Ascend-Huawei/HiFly_Drone/wiki/TP-Link-Wireless-Router-Setup)
 - [Asynchronous and Parallel Inference](https://github.com/Ascend-Huawei/HiFly_Drone/wiki/Multiprocess-Inference)
 - [PID Tracker](https://github.com/Ascend-Huawei/HiFly_Drone/wiki/Closed-Loop-PID-Tracker)
-- [HiFLy Quick Start](https://github.com/Ascend-Huawei/HiFly_Drone/wiki/Hands-on-Quick-Start-Guide)
+- [HiFly Quick Start](https://github.com/Ascend-Huawei/HiFly_Drone/wiki/Hands-on-Quick-Start-Guide)
