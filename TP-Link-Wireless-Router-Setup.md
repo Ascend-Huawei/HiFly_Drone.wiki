@@ -9,25 +9,18 @@
 You must configure the wireless router before using it to connect the 200DK and the drone. Click [here](https://www.youtube.com/watch?v=sb1yfRHjV80) to watch the configuration video or follow the steps below:
 
 1. Set the TPLink wireless router to **Client mode** and connect it to the laptop via ethernet
-    1. Go to [tplinkwifi.net](http://tplinkwifi.net), login with admin/admin to use the configuration GUI to setup the router
+    1. On your browser, navigate to [tplinkwifi.net](http://tplinkwifi.net), login with admin/admin as the user:password. This enables you to use the configuration GUI to setup wirelss connection on the router.
     2. Choose the **Quick Setup** option and choose **SmartIP**
     2. Turn on Tello drone to activate its wireless network (TELLO-61FFCF)
     3. Scan nearby networks on TPLink GUI and select the Tello drone network
 
     By now you should have configured the TP Link wireless router to connect to Tello's wireless network
 
-2. Remove the TPLink ethernet connection from your laptop and connect it to the Atlas 200 DK. 
-3. Turn on the 200 DK and connect it to the laptop using USB connection 
+2. Remove the TPLink ethernet connection from your laptop and connect the router to the Atlas 200 DK. 
+3. Turn on the 200 DK and connect it to the laptop using USB connection. 
     1. SSH into the DK from your laptop (IP address should be 192.168.1.2)
-    2. Run ifconfig on the CLI to see if there is ethernet connection (check if it detects the wireless router, if not, try rebooting DK)
-4. Navigate to the project directory and run the main.py script
-    
-    ```bash
-    source venv/bin/activate
-    cd src
-    python3 main.py
-    ```
-   If the script returns the battery then this means your Atlas 200 DK is connected wirelessly to the drone.
+    2. Run `ifconfig` on the CLI to see if there is ethernet interface "eth0" (This essentially checks if the board is able to detect the wireless router. If there is no ethernet interface, either try rebooting DK or go throug step 1. again).
+4. Test the connection between the board and the drone.
 
 ### Common connection issues
 If the wireless connection drops and the 200 DK is unable to communicate with the drone, you can try the steps in the following order to try to resolve the issue: 
